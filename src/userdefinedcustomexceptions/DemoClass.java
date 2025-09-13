@@ -1,5 +1,6 @@
 package userdefinedcustomexceptions;
 
+//demo calss created
 public class DemoClass {
     public static void main(String[] args) {
         try{

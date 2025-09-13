@@ -1,5 +1,6 @@
 package withexceptionhandling;
 
+//try catch example
 public class TryCatchExample {
 
     public static void main(String[] args) {

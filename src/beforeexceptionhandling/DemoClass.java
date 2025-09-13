@@ -1,5 +1,6 @@
 package beforeexceptionhandling;
 
+//Demo Class created
 public class DemoClass {
 
     public static void main(String[] args) {

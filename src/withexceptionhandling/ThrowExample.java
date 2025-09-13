@@ -1,5 +1,6 @@
 package withexceptionhandling;
 
+//use of throw
 public class ThrowExample {
     public static void main(String[] args) {
         try{

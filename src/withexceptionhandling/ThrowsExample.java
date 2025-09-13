@@ -1,5 +1,6 @@
 package withexceptionhandling;
 
+//use of throws
 public class ThrowsExample {
 
     public static void demo() throws InterruptedException, IllegalAccessException {

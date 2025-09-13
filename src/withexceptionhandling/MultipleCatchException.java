@@ -1,5 +1,6 @@
 package withexceptionhandling;
 
+//multiple catch exceptions
 public class MultipleCatchException {
     public static void main(String[] args) {
         int a =10;

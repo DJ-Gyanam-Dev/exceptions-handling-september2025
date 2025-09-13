@@ -1,5 +1,6 @@
 package withexceptionhandling;
 
+//use of final keyword
 public class FinallyExample {
     public static void main(String[] args) {
         int a=10;
